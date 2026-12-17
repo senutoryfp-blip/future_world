@@ -1,0 +1,263 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #080817;
+    color: white;
+}
+
+/* Шапка сайта */
+
+header {
+    background: #111126;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #39245e;
+}
+
+header h2 {
+    color: #a875ff;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #a875ff;
+}
+
+/* Главный экран */
+
+.main {
+    min-height: 75vh;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.main-text {
+    max-width: 500px;
+}
+
+.small-text {
+    color: #a875ff;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.main h1 {
+    font-size: 60px;
+    line-height: 1.1;
+}
+
+.main h1 span {
+    color: #a875ff;
+}
+
+.main-text p {
+    color: #b8b8ce;
+    line-height: 1.7;
+}
+
+.main-image img {
+    width: 100%;
+    max-width: 450px;
+    border-radius: 20px;
+    box-shadow: 0 0 30px #793cff55;
+}
+
+.button {
+    display: inline-block;
+    background: #853cff;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #a875ff;
+    transform: translateY(-4px);
+}
+
+/* Общие разделы */
+
+section:not(.main) {
+    padding: 80px 8%;
+}
+
+.title {
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Карточки технологий */
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #15152d;
+    width: 280px;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #39305b;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #853cff55;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    color: #b58aff;
+    padding: 0 18px;
+}
+
+.card p {
+    color: #b8b8ce;
+    padding: 0 18px 20px;
+    line-height: 1.6;
+}
+
+/* Польза технологий */
+
+.information {
+    background: #111126;
+}
+
+.benefits {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.benefit {
+    background: #1b1b38;
+    padding: 25px;
+    border-radius: 15px;
+    width: 250px;
+    border: 1px solid #39305b;
+}
+
+.benefit h3 {
+    color: #b58aff;
+}
+
+.benefit p {
+    color: #b8b8ce;
+    line-height: 1.6;
+}
+
+/* Будущее */
+
+.future-box {
+    background: linear-gradient(135deg, #211342, #15152d);
+    max-width: 650px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #7543c5;
+}
+
+.future-box h3 {
+    color: #b58aff;
+}
+
+.future-box li {
+    margin: 18px 0;
+    color: #d0cce0;
+}
+
+/* Заключение */
+
+.contacts {
+    text-align: center;
+    background: #111126;
+}
+
+.contacts p:not(.small-text) {
+    max-width: 650px;
+    margin: 20px auto;
+    color: #b8b8ce;
+    line-height: 1.8;
+}
+
+/* Подвал */
+
+footer {
+    background: #080817;
+    text-align: center;
+    padding: 25px;
+    color: #85859f;
+}
+
+/* Адаптация под телефон */
+
+@media (max-width: 750px) {
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+    }
+
+    .main {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .main h1 {
+        font-size: 42px;
+    }
+
+    .main-image img {
+        max-width: 100%;
+    }
+
+    .title {
+        font-size: 28px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .benefit {
+        width: 100%;
+    }
+}
